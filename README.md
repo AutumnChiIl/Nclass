@@ -4,10 +4,10 @@ Nclass 是一款适用于 Windows 和 Android 的课程表应用。导入课表�
 
 ## 下载和安装
 
-| 平台 | 首发版本 | 下载 |
+| 平台 | 当前版本 | 下载 |
 | --- | --- | --- |
-| Windows（x64） | 2.2.38 | [Nclass.exe](https://github.com/AutumnChiIl/Nclass/releases/download/v1.0.0/Nclass.exe) |
-| Android 10 及以上 | 1.6.3 | [Nclass.apk](https://github.com/AutumnChiIl/Nclass/releases/download/v1.0.0/Nclass.apk) |
+| Windows（x64） | 2.2.41 | [Nclass.exe](https://github.com/AutumnChiIl/Nclass/releases/latest/download/Nclass.exe) |
+| Android 10 及以上 | 1.7.2 | [Nclass.apk](https://github.com/AutumnChiIl/Nclass/releases/latest/download/Nclass.apk) |
 
 在 [GitHub Releases](https://github.com/AutumnChiIl/Nclass/releases) 可以查看版本说明和安装包。
 
@@ -52,8 +52,8 @@ Nclass 是一款适用于 Windows 和 Android 的课程表应用。导入课表�
 ## Android 版用法
 
 - **日课表**：点底部日历图标。轻点上方日期或左右滑动可切换日期，点「回到今天」可返回当天。页面也会提示下一节课或正在上课的倒计时。
-- **周课表**：点底部四格图标。周总览按日期分列、时间分行，可左右滑动或点箭头换周，点「本周」返回当前周。点课程卡可查看详情。
-- **打印**：在周课表点「打印这周课表」，使用 Android 的系统打印界面。
+- **周课表**：点底部四格图标。周总览按日期分列，以整点为刻度。往下滑可以看到晚课，顶部的日期和星期会留在原位。左右滑动或点箭头可以换周，点「本周」返回当前周。
+- **横屏和课程详情**：横屏时可在左侧月历选日期，在右侧查看课程。点课程卡打开详情，点弹窗外的空白处即可关闭。
 - **我的**：点底部人物图标，可导入课表、搜索课程，以及打开「使用教程」和「关于 Nclass」。
 - **课前通知**：在「我的」→「偏好设置」打开「上课提醒」，再选「提前提醒」的分钟数。按提示允许通知。如果页面显示「允许准时提醒」，可点进去开启对应的系统权限。
 - **桌面小组件**：长按手机主屏幕的空白处 →「小组件」→ 找到「Nclass」，把「下一节课」或「本周课表」拖到桌面。前者显示当前或下一节课的信息，后者显示本周课程。点击小组件可打开对应课表页面。
