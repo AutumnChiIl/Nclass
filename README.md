@@ -6,8 +6,8 @@ Nclass 是一款适用于 Windows 和 Android 的课程表应用。导入课表�
 
 | 平台 | 当前版本 | 下载 |
 | --- | --- | --- |
-| Windows（x64） | 2.2.41 | [Nclass.exe](https://github.com/AutumnChiIl/Nclass/releases/latest/download/Nclass.exe) |
-| Android 10 及以上 | 1.7.2 | [Nclass.apk](https://github.com/AutumnChiIl/Nclass/releases/latest/download/Nclass.apk) |
+| Windows（x64） | 2.2.67 | [Nclass.exe](https://github.com/AutumnChiIl/Nclass/releases/latest/download/Nclass.exe) |
+| Android 10 及以上 | 1.7.2 | [Nclass.apk](https://github.com/AutumnChiIl/Nclass/releases/download/v1.1.0/Nclass.apk) |
 
 在 [GitHub Releases](https://github.com/AutumnChiIl/Nclass/releases) 可以查看版本说明和安装包。
 
@@ -46,7 +46,7 @@ Nclass 是一款适用于 Windows 和 Android 的课程表应用。导入课表�
 - **看今日安排和倒计时**：左侧「今日课程」列出当天的课程。侧栏会显示下一节课或正在上的课，并倒计时到上课或下课。当天课程已经结束时会显示结束状态。
 - **搜索和打印**：点「搜索课程」，可按课程名、教师或教室查找全学期安排。点「打印本周」打开本周课表的打印对话框，在系统提供 PDF 打印机时也可保存为 PDF。
 - **任务栏倒计时**：在 Windows 任务栏剩余空间中显示秒级倒计时。悬停可看课程、时间和教室，单击可打开 Nclass。右键托盘图标，勾选或取消「显示任务栏倒计时」。任务栏空间不足时可能暂时不显示。
-- **课前通知**：右键右下角的 Nclass 托盘图标，在「提醒时间」中选提前 5、10、15、30、45 或 60 分钟。可点「发送测试提醒」检查通知，在 Windows 的通知设置中允许 Nclass 发送通知。
+- **课前通知**：右键右下角的 Nclass 托盘图标，在「提醒时间」中选提前 5、10、15、30、45 或 60 分钟。在 Windows 的通知设置中允许 Nclass 发送通知。
 - **后台和退出**：点击主窗口的关闭按钮会收起窗口，提醒继续运行。单击托盘图标可重新打开，可在托盘菜单中选择「暂停今天的提醒」或「登录后自动启动」。选择「退出」并确认会结束后台，停止本次运行的提醒。
 
 ## Android 版用法
